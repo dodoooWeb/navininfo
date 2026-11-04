@@ -1,0 +1,12 @@
+{
+  "name": "navin-info",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chheang Navin - Architectural Portfolio",
+  "scripts": {
+    "dev": "npm --prefix portfolio run dev",
+    "build": "npm --prefix portfolio run build",
+    "start": "npm --prefix portfolio start",
+    "lint": "npm --prefix portfolio run lint"
+  }
+}
